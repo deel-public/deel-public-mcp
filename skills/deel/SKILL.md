@@ -1,6 +1,6 @@
 ---
 name: deel
-description: Use when the user asks about Deel data or actions: contracts, hiring and EOR, people/HRIS, time off, invoices and payments, payslips, benefits, compliance, IT assets, onboarding, immigration, or country/currency reference data. Guides safe, efficient use of the Deel MCP tools.
+description: "Use when the user asks about Deel data or actions: contracts, hiring and EOR, people/HRIS, time off, invoices and payments, payslips, benefits, compliance, IT assets, onboarding, immigration, or country/currency reference data. Guides safe, efficient use of the Deel MCP tools."
 ---
 
 # Using the Deel MCP tools
